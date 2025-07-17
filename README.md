@@ -1,0 +1,2 @@
+# Grocery_Product_Recommendation_Algorithm
+This project implements a product recommendation system aimed at grocery stores, using Machine Learning with a focus on personalized suggestions based on customers' purchase history.  Technologies Used Python 3.10+  Streamlit – Interactive web interface  Pandas / NumPy – Data Manipulation  Scikit-learn – ML Algorithms  Surprise (optional) – User-based recommendation  Matplotlib / Seaborn – Data Visualization
